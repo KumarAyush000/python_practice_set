@@ -1,0 +1,432 @@
+Perfect. For today’s 2 hours, the smartest thing is not random coding — it’s to practice the kind of Python fundamental questions that expose weakness in interviews.
+
+I’ll give you a structured 2-hour Python fundamentals drill focused on:
+- syntax confidence
+- logic building
+- interview-style thinking
+- Python-specific clarity
+
+This is designed so you stop freezing when asked basic coding questions.
+
+==================================================
+YOUR 2-HOUR PYTHON FUNDAMENTALS PRACTICE SET
+==================================================
+
+Total Time: 2 Hours
+
+Structure:
+- Round 1: Python Basics → 25 min
+- Round 2: Strings / Lists / Dicts → 35 min
+- Round 3: Functions / OOP / Errors → 30 min
+- Round 4: Mini Interview Set → 30 min
+
+==================================================
+RULES FOR TODAY
+==================================================
+
+While solving:
+- Do NOT copy-paste from internet
+- Solve in your own Python
+- First write logic in comments
+- Then code
+- If stuck for more than 7 minutes, move ahead and return later
+
+==================================================
+ROUND 1 — PYTHON BASICS (25 mins)
+==================================================
+
+Q1. Swap two numbers without using a third variable
+Example:
+a = 10
+b = 20
+Output:
+a = 20
+b = 10
+
+Q2. Check if a number is even or odd
+Input:
+7
+Output:
+Odd
+
+Q3. Find the largest of 3 numbers
+Input:
+10, 25, 17
+Output:
+25
+
+Q4. Write a program to check whether a number is positive, negative, or zero
+
+Q5. Print numbers from 1 to 20
+Then modify it to:
+- print only even numbers
+- print only odd numbers
+
+Q6. Print the multiplication table of a number
+Input:
+5
+Output:
+5 x 1 = 5
+5 x 2 = 10
+...
+5 x 10 = 50
+
+Q7. Find the sum of first n natural numbers
+Input:
+n = 10
+Output:
+55
+
+Q8. Count how many digits are in a number
+Input:
+98765
+Output:
+5
+
+Q9. Reverse a number
+Input:
+1234
+Output:
+4321
+
+Q10. Check whether a number is a palindrome
+Example:
+121 -> True
+123 -> False
+
+==================================================
+ROUND 2 — STRINGS / LISTS / DICTIONARIES (35 mins)
+==================================================
+
+--------------------
+STRINGS
+--------------------
+
+Q11. Reverse a string
+Input:
+"python"
+Output:
+"nohtyp"
+
+Q12. Check if a string is a palindrome
+Example:
+"madam" -> True
+"hello" -> False
+
+Q13. Count vowels in a string
+Input:
+"interview"
+Output:
+4
+
+Q14. Count frequency of each character in a string
+Input:
+"banana"
+Output:
+{'b': 1, 'a': 3, 'n': 2}
+
+Q15. Remove all spaces from a string
+Input:
+"hello world python"
+Output:
+"helloworldpython"
+
+Q16. Find the first non-repeating character in a string
+Input:
+"swiss"
+Output:
+"w"
+
+--------------------
+LISTS
+--------------------
+
+Q17. Find the largest element in a list
+Input:
+[4, 9, 1, 20, 7]
+Output:
+20
+
+Q18. Find the second largest element in a list
+Input:
+[10, 50, 30, 20]
+Output:
+30
+
+Q19. Remove duplicates from a list
+Input:
+[1, 2, 2, 3, 4, 4, 5]
+Output:
+[1, 2, 3, 4, 5]
+
+Q20. Count how many times an element appears in a list
+Input:
+[1, 2, 3, 2, 2, 4], element = 2
+Output:
+3
+
+Q21. Find common elements between two lists
+Input:
+[1, 2, 3, 4]
+[3, 4, 5, 6]
+Output:
+[3, 4]
+
+Q22. Move all zeros to the end
+Input:
+[1, 0, 2, 0, 3, 0, 4]
+Output:
+[1, 2, 3, 4, 0, 0, 0]
+
+--------------------
+DICTIONARIES
+--------------------
+
+Q23. Create a dictionary from two lists
+Input:
+keys = ["name", "age", "city"]
+values = ["Ayush", 22, "Pune"]
+Output:
+{'name': 'Ayush', 'age': 22, 'city': 'Pune'}
+
+Q24. Find the key with the highest value
+Input:
+{"a": 10, "b": 25, "c": 15}
+Output:
+"b"
+
+Q25. Merge two dictionaries
+Input:
+d1 = {"a": 1, "b": 2}
+d2 = {"c": 3, "d": 4}
+Output:
+{"a": 1, "b": 2, "c": 3, "d": 4}
+
+==================================================
+ROUND 3 — FUNCTIONS / OOP / EXCEPTIONS (30 mins)
+==================================================
+
+--------------------
+FUNCTIONS
+--------------------
+
+Q26. Write a function to check if a number is prime
+
+Q27. Write a function to calculate factorial of a number
+
+Q28. Write a function that returns:
+- sum
+- average
+- maximum
+
+from a list
+
+Input:
+[10, 20, 30, 40]
+Output:
+(100, 25.0, 40)
+
+Q29. Write a function to count uppercase and lowercase letters in a string
+Input:
+"PyThOn"
+Output:
+Uppercase: 3
+Lowercase: 3
+
+Q30. Write a function that accepts any number of arguments and returns their sum
+(Hint: *args)
+
+--------------------
+OOP
+--------------------
+
+Q31. Create a class Student
+Attributes:
+- name
+- age
+- marks
+
+Methods:
+- display_info()
+- is_pass() → return True if marks >= 40 else False
+
+Q32. Create a class BankAccount
+Attributes:
+- account_holder
+- balance
+
+Methods:
+- deposit(amount)
+- withdraw(amount)
+- show_balance()
+
+Add validation so balance cannot go negative.
+
+Q33. Demonstrate inheritance
+Create:
+- Person
+- Employee inherits from Person
+
+Add:
+- name
+- age
+- salary
+
+Then print employee details.
+
+--------------------
+EXCEPTIONS
+--------------------
+
+Q34. Write a program that handles division by zero using try-except
+
+Q35. Write a program that safely converts user input into integer
+If invalid, print:
+Invalid input
+
+==================================================
+ROUND 4 — MINI INTERVIEW SET (30 mins)
+==================================================
+
+Q36. Find duplicate elements in a list
+Input:
+[1, 2, 3, 2, 4, 5, 1]
+Output:
+[1, 2]
+
+Q37. Find the most frequent element in a list
+Input:
+[1, 2, 2, 3, 3, 3, 4]
+Output:
+3
+
+Q38. Check if two strings are anagrams
+Example:
+"listen", "silent" -> True
+"hello", "world" -> False
+
+Q39. Flatten a nested list (1 level only)
+Input:
+[[1, 2], [3, 4], [5, 6]]
+Output:
+[1, 2, 3, 4, 5, 6]
+
+Q40. Count words in a sentence
+Input:
+"Python is easy to learn"
+Output:
+5
+
+Q41. Find all even numbers from a list using list comprehension
+Input:
+[1, 2, 3, 4, 5, 6]
+Output:
+[2, 4, 6]
+
+Q42. Create a dictionary where keys are numbers from 1 to 5 and values are their squares
+Output:
+{1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
+
+Q43. Sort a list of tuples by second element
+Input:
+[("a", 3), ("b", 1), ("c", 2)]
+Output:
+[("b", 1), ("c", 2), ("a", 3)]
+
+Q44. Read a text file and count how many lines it has
+(Use file handling)
+
+Q45. Write a Python program to find whether a given year is a leap year
+
+==================================================
+BONUS — IF YOU FINISH EARLY
+==================================================
+
+Q46. Difference between:
+- list vs tuple
+- set vs dictionary
+- is vs ==
+- shallow copy vs deep copy
+
+Q47. Explain:
+- mutable vs immutable
+- pass by object reference in Python
+- __init__
+- self
+- *args and **kwargs
+
+Q48. What is the output?
+
+a = [1, 2, 3]
+b = a
+b.append(4)
+print(a)
+
+Q49. What is the output?
+
+x = "hello"
+print(x[::-1])
+
+Q50. What is the output?
+
+def func(val=[]):
+    val.append(1)
+    return val
+
+print(func())
+print(func())
+
+This one is a classic interview trap.
+
+==================================================
+BEST WAY TO USE THIS TODAY
+==================================================
+
+First 25 min:
+Solve Q1 to Q10
+
+Next 35 min:
+Solve Q11 to Q25
+
+Next 30 min:
+Solve Q26 to Q35
+
+Last 30 min:
+Solve Q36 to Q45
+
+==================================================
+IMPORTANT
+==================================================
+
+Mark each question like this:
+- [OK] = solved without help
+- [STRUGGLE] = solved with struggle
+- [MISS] = couldn’t solve
+
+That will show you your actual interview weak areas.
+
+==================================================
+BEST HIGH-VALUE SUBSET (IF YOU WANT ONLY THE MOST IMPORTANT ONES)
+==================================================
+
+Must-solve:
+- Q6
+- Q9
+- Q10
+- Q11
+- Q12
+- Q14
+- Q16
+- Q18
+- Q19
+- Q21
+- Q22
+- Q26
+- Q27
+- Q30
+- Q31
+- Q32
+- Q36
+- Q37
+- Q38
+- Q43
